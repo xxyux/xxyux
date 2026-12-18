@@ -53,10 +53,7 @@
 </p>
 
 <a href="https://github.com/xxyux/xxyux/blob/main/assets/contributions.md">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
-    <img src="./assets/contributions-light.svg" alt="My contributions by language: lines added in public commits, including forks and upstream pull requests. Open the full table and methodology." width="720">
-  </picture>
+  <img src="./assets/contributions-dark.svg" alt="My contributions by language: lines added in public commits, including forks and upstream pull requests. Open the full table and methodology." width="720">
 </a>
 
 <p align="left">

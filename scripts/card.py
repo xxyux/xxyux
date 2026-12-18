@@ -3,14 +3,10 @@ from html import escape
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / 'assets'
-THEMES = {
-    'dark': ('#1a1b27', '#e3e8ff', '#adb9db', '#5187de', '#303751'),
-    'light': ('#ffffff', '#172444', '#465679', '#316bb5', '#e1e7ef'),
-}
 
 
-def card(rows, total, theme):
-    bg, ink, muted, blue, rule = THEMES[theme]
+def card(rows, total):
+    bg, ink, muted, blue, rule = '#1a1b27', '#e3e8ff', '#adb9db', '#5187de', '#303751'
     parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" aria-labelledby="title desc">
   <title id="title">My contributions by language</title>
   <desc id="desc">{total:,} added source lines in public commits, including forks and PRs. {'; '.join(f'{escape(k)}: {n:,}' for k, n in rows)}.</desc>
@@ -45,8 +41,7 @@ def render(counts):
     all_rows = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
     rows = all_rows if len(all_rows) <= 6 else all_rows[:5] + [('Other', sum(n for _, n in all_rows[5:]))]
     OUT.mkdir(exist_ok=True)
-    for theme in THEMES:
-        (OUT / f'contributions-{theme}.svg').write_text(card(rows, total, theme))
+    (OUT / 'contributions-dark.svg').write_text(card(rows, total))
     table = ['# My contributions by language', '', '| Language | Lines added | Share |', '|---|---:|---:|']
     table.extend(f'| {lang} | {n:,} | {100*n/total:.2f}% |' for lang, n in all_rows)
     table += [f'| **Total** | **{total:,}** | **100%** |', '',

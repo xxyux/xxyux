@@ -1,0 +1,33 @@
+name: Refresh contribution card
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'xxyux/xxyux' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install requests
+      - run: python scripts/contributions.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Update generated files only when the totals change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- assets/contributions-light.svg assets/contributions-dark.svg assets/contributions.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public contribution statistics'
+          gh auth setup-git
+          git push origin HEAD:main

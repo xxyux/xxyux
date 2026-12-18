@@ -17,11 +17,16 @@
 
 ## Featured Work ✨
 
+### ⚙️ Optimizers
+
 - 🧩 **[MixedOptimizer](https://github.com/PaddlePaddle/Paddle/pull/79844)** — lets one distributed training run use different optimizers and hyperparameters for different parameter groups. In Paddle, `MixedShardingOptimizer` keeps matrices whole when their update rules require it and shards other tensors element-wise.
-- 🎯 **Deterministic FlashAttention & FlashMask** — added [deterministic backward kernels](https://github.com/PaddlePaddle/flash-attention/pull/93) and [Paddle integration](https://github.com/PaddlePaddle/Paddle/pull/76496) for v3, then [made empty-tile skipping work with deterministic scheduling](https://github.com/PaddlePaddle/flash-attention/pull/144).
 - ⚡ **[Muon with distributed sharding](https://github.com/PaddlePaddle/Paddle/pull/78335)** — brought Newton–Schulz orthogonalized updates to Paddle and kept them local by assigning whole matrices to owner ranks. Also worked on [batched Newton–Schulz](https://github.com/PaddlePaddle/Paddle/pull/79482) and [symmetric GEMM](https://github.com/PaddlePaddle/Paddle/pull/79694) for Muon updates.
-- 📐 **[Memory-efficient variable-length attention](https://github.com/PaddlePaddle/Paddle/pull/76886)** — removed padding from the log-sum-exp buffer in FlashAttention and FlashMask v2, so it scales with the actual number of tokens rather than the longest sequence in the batch.
 - 🔀 **[Model-aware Muon sharding](https://github.com/PaddlePaddle/Paddle/pull/78716)** — let frameworks define how Muon splits QKV and FFN weights for updates, and let the sharding optimizer discover communication groups from parameter metadata instead of hard-coding dense and MoE paths.
+
+### 🎯 Attention
+
+- **Deterministic FlashAttention & FlashMask v3** — added [deterministic backward kernels](https://github.com/PaddlePaddle/flash-attention/pull/93) and [Paddle integration](https://github.com/PaddlePaddle/Paddle/pull/76496), then [made empty-tile skipping work with deterministic scheduling](https://github.com/PaddlePaddle/flash-attention/pull/144).
+- 📐 **[Memory-efficient variable-length attention](https://github.com/PaddlePaddle/Paddle/pull/76886)** — removed padding from the log-sum-exp buffer in FlashAttention and FlashMask v2, so it scales with the actual number of tokens rather than the longest sequence in the batch.
 
 ## Experience 💼
 

@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" aria-labelledby="title desc">
   <title id="title">My contributions by language</title>
-  <desc id="desc">84,767 added source lines in public commits, including forks and PRs. Python: 36,953; CUDA: 21,431; C/C++ headers: 10,970; C++: 8,292; C: 2,530; Other: 4,591.</desc>
+  <desc id="desc">85,031 added source lines in public commits, including forks and PRs. Python: 37,152; CUDA: 21,431; C/C++ headers: 10,970; C++: 8,292; C: 2,530; Other: 4,656.</desc>
   <rect width="720" height="250" rx="9" fill="#1a1b27"/>
   <g font-family="Segoe UI, DejaVu Sans, sans-serif" fill="#e3e8ff" font-size="14">
     <text x="24" y="33" font-size="19" font-weight="bold">My contributions by language</text>
-    <text x="696" y="33" text-anchor="end" font-weight="bold">84,767 lines added</text>
+    <text x="696" y="33" text-anchor="end" font-weight="bold">85,031 lines added</text>
     <text x="24" y="56" fill="#adb9db" font-size="13">Public commits · Personal repositories, forks and upstream pull requests</text>
     <path d="M24 70H696" stroke="#303751"/>
     <g tabindex="0">
-      <title>Python · 36,953 lines added (43.6%)</title>
+      <title>Python · 37,152 lines added (43.7%)</title>
       <rect x="20" y="78" width="680" height="26" fill="transparent"/>
       <text x="24" y="96">Python</text>
       <path fill="#5187de" d="M163 86h358.000q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
-      <text x="614" y="96" text-anchor="end">36,953</text>
-      <text x="696" y="96" text-anchor="end" fill="#adb9db">43.6%</text>
+      <text x="614" y="96" text-anchor="end">37,152</text>
+      <text x="696" y="96" text-anchor="end" fill="#adb9db">43.7%</text>
     </g>
     <g tabindex="0">
-      <title>CUDA · 21,431 lines added (25.3%)</title>
+      <title>CUDA · 21,431 lines added (25.2%)</title>
       <rect x="20" y="104" width="680" height="26" fill="transparent"/>
       <text x="24" y="122">CUDA</text>
-      <path fill="#5187de" d="M163 112h205.943q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
+      <path fill="#5187de" d="M163 112h204.818q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
       <text x="614" y="122" text-anchor="end">21,431</text>
-      <text x="696" y="122" text-anchor="end" fill="#adb9db">25.3%</text>
+      <text x="696" y="122" text-anchor="end" fill="#adb9db">25.2%</text>
     </g>
     <g tabindex="0">
       <title>C/C++ headers · 10,970 lines added (12.9%)</title>
       <rect x="20" y="130" width="680" height="26" fill="transparent"/>
       <text x="24" y="148">C/C++ headers</text>
-      <path fill="#5187de" d="M163 138h103.465q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
+      <path fill="#5187de" d="M163 138h102.889q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
       <text x="614" y="148" text-anchor="end">10,970</text>
       <text x="696" y="148" text-anchor="end" fill="#adb9db">12.9%</text>
     </g>
@@ -35,7 +35,7 @@
       <title>C++ · 8,292 lines added (9.8%)</title>
       <rect x="20" y="156" width="680" height="26" fill="transparent"/>
       <text x="24" y="174">C++</text>
-      <path fill="#5187de" d="M163 164h77.230q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
+      <path fill="#5187de" d="M163 164h76.795q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
       <text x="614" y="174" text-anchor="end">8,292</text>
       <text x="696" y="174" text-anchor="end" fill="#adb9db">9.8%</text>
     </g>
@@ -43,17 +43,17 @@
       <title>C · 2,530 lines added (3.0%)</title>
       <rect x="20" y="182" width="680" height="26" fill="transparent"/>
       <text x="24" y="200">C</text>
-      <path fill="#5187de" d="M163 190h20.784q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
+      <path fill="#5187de" d="M163 190h20.652q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
       <text x="614" y="200" text-anchor="end">2,530</text>
       <text x="696" y="200" text-anchor="end" fill="#adb9db">3.0%</text>
     </g>
     <g tabindex="0">
-      <title>Other · 4,591 lines added (5.4%)</title>
+      <title>Other · 4,656 lines added (5.5%)</title>
       <rect x="20" y="208" width="680" height="26" fill="transparent"/>
       <text x="24" y="226">Other</text>
-      <path fill="#5187de" d="M163 216h40.974q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
-      <text x="614" y="226" text-anchor="end">4,591</text>
-      <text x="696" y="226" text-anchor="end" fill="#adb9db">5.4%</text>
+      <path fill="#5187de" d="M163 216h41.367q4.000 0 4.000 4.000v2.000q0 4.000 -4.000 4.000H163Z"/>
+      <text x="614" y="226" text-anchor="end">4,656</text>
+      <text x="696" y="226" text-anchor="end" fill="#adb9db">5.5%</text>
     </g>
   </g>
 </svg>
